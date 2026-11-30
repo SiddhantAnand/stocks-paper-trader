@@ -850,3 +850,5 @@ TypeError: Cannot convert tz-naive timestamps, use tz_localize to localize
 2026-11-30 03:46:37 live: session 2026-11-30, this run hands over at 30 Nov 09:16 if still busy
 2026-11-30 09:10:02 premarket: trading day, positions aged 
 2026-11-30 09:16:37 live: time budget used, handing over to a fresh run
+2026-11-30 09:17:12 live: session 2026-11-30, this run hands over at 30 Nov 14:40 if still busy
+2026-11-30 14:40:00 live: time budget used, handing over to a fresh run
