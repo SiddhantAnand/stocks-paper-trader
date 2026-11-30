@@ -1,8 +1,8 @@
-# Daily paper-trading report - Fri, 27 Nov 2026
+# Daily paper-trading report - Mon, 30 Nov 2026
 > Practice trading with Rs 1,00,000 of virtual money. No real money is used. Run: 2026-10-07 to 2026-12-02.
 
 ## Today in one line
-**No new trades today.** 82 stocks moved 3% or more, and 0 scored above the model's bar of 1.2.
+**No new trades today.** 105 stocks moved 3% or more, and 0 scored above the model's bar of 1.4.
 
 ## Scoreboard (main strategy)
 | Measure | Value |
@@ -19,42 +19,51 @@
 | Evidence so far | 28 of ~80 trades needed for a reliable verdict |
 
 ## What happened today
-### Sold
-| Book | Stock | Bought at | Sold at | Result | Profit / loss | Why it was sold |
-|---|---|---|---|---|---|---|
-| shadow | **SPECTRUM** | 3,878.60 | 3,762.24 | ▼ -3.35% | -Rs 780 | Hit the stop-loss (limits the loss) |
+### Bought
+| Book | Stock | Price | Amount | Why |
+|---|---|---|---|---|
+| shadow | **TECHM** | 923.00 | Rs 23,075 | moved -49.1% today and closed near the day's high; volume 1.6x normal; uptrend; RSI 16; model score +1.03 (bar 1.4); similar past setups averaged -2.75%; bought at reduced size; shadow: score bar 0.4, up to 2 stocks, hold 1 day(s), target +4.0%, stop-loss -3.0% |
+| shadow | **KTKBANK** | 321.80 | Rs 23,170 | moved -4.0% today and closed near the day's low; volume 0.5x normal; uptrend; RSI 43; model score +0.48 (bar 1.4); similar past setups averaged -0.59%; bought at reduced size; shadow: score bar 0.4, up to 2 stocks, hold 1 day(s), target +4.0%, stop-loss -3.0% |
+
+## Stocks we're holding
+| Book | Stock | Bought on | Buy price | Latest | Change | Sell if it reaches | Sell if it falls to |
+|---|---|---|---|---|---|---|---|
+| shadow | **TECHM** | 2026-11-30 | 923.00 | 950.50 | ▲ +2.98% | 959.92 (profit target) | 895.31 (stop-loss) |
+| shadow | **KTKBANK** | 2026-11-30 | 321.80 | 323.30 | ▲ +0.47% | 334.67 (profit target) | 312.15 (stop-loss) |
+
+_Anything not sold by target or stop-loss is sold at about 3:15 pm on the next trading day (2 days for T2T stocks)._
 
 ## Today's market check
 | Measure | Value |
 |---|---|
-| Nifty 50 | 25,607 (▼ -1.07%) |
-| Market fear (India VIX) | 16.6 - nervous (below 15 calm, 15-20 nervous, above 20 fearful) |
-| Stocks scanned | 1,037 |
-| Moved 3% or more today | 82 |
-| Scored above the bar (1.2) | 0 |
+| Nifty 50 | 26,151 (▲ +2.12%) |
+| Market fear (India VIX) | 16.3 - nervous (below 15 calm, 15-20 nervous, above 20 fearful) |
+| Stocks scanned | 1,033 |
+| Moved 3% or more today | 105 |
+| Scored above the bar (1.4) | 0 |
 
 ## Top candidates the model looked at
 | Stock | Today's move | Model score | Decision |
 |---|---|---|---|
-| THOMASCOOK | ▼ -5.53% | -0.26 | Skipped - score below the bar |
-| MBAPL | ▲ +3.14% | -0.48 | Skipped - score below the bar |
-| HAL | ▲ +3.37% | -0.56 | Skipped - score below the bar |
-| AEGISLOG | ▲ +6.96% | -0.59 | Skipped - score below the bar |
-| ANGELONE | ▲ +5.29% | -0.60 | Skipped - score below the bar |
-| TEXRAIL | ▲ +5.92% | -0.61 | Skipped - score below the bar |
-| HCLTECH | ▼ -3.17% | -0.62 | Skipped - score below the bar |
-| NEOGEN | ▲ +4.29% | -0.64 | Skipped - score below the bar |
+| TECHM | ▼ -49.12% | +1.03 | Skipped - score below the bar |
+| KTKBANK | ▼ -4.01% | +0.48 | Skipped - score below the bar |
+| THANGAMAYL | ▼ -3.91% | +0.41 | Skipped - score below the bar |
+| HEXT | ▼ -3.79% | +0.33 | Skipped - score below the bar |
+| PFOCUS | ▼ -4.52% | +0.33 | Skipped - score below the bar |
+| MANAPPURAM | ▼ -4.18% | +0.26 | Skipped - score below the bar |
+| SCI | ▼ -3.04% | +0.26 | Skipped - score below the bar |
+| EQUITASBNK | ▼ -3.17% | +0.25 | Skipped - score below the bar |
 
 ## How the model is learning
-- Retrained tonight on **55,758** past setups, including every setup that finished today. Recent data counts more.
-- The bar to buy is **1.2** and position size is **50%**. Both tighten automatically after a losing streak and relax after a winning one.
-- Prediction check: of 3844 past predictions, stocks above the bar averaged ▲ +0.03% next day vs ▼ -0.51% for the rest.
+- Retrained tonight on **55,735** past setups, including every setup that finished today. Recent data counts more.
+- The bar to buy is **1.4** and position size is **50%**. Both tighten automatically after a losing streak and relax after a winning one.
+- Prediction check: of 3928 past predictions, stocks above the bar averaged ▼ -0.11% next day vs ▼ -0.49% for the rest.
 
 ## Experiments running alongside
 | Book | Value | Total profit / loss | Trades | What it tests |
 |---|---|---|---|---|
 | lookalike | Rs 93,280 | -Rs 6,720 | 28 | Experiment: buys the most similar-looking stock to each main pick, to test whether 'similar stocks' also work. |
-| shadow | Rs 93,837 | -Rs 6,163 | 32 | Practice account: settings found by the weekly self-tuning. They replace the main settings automatically if they make more money over 20 trades. |
+| shadow | Rs 94,633 | -Rs 5,367 | 32 | Practice account: settings found by the weekly self-tuning. They replace the main settings automatically if they make more money over 20 trades. |
 
 ## How this works
 1. **3:15 pm every trading day:** the system scans about 1,100 NSE stocks and keeps those that moved 3% or more today and trade at least Rs 5 crore a day.

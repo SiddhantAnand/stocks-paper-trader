@@ -28,7 +28,9 @@
    "eod"
   ],
   "2026-11-30": [
-   "premarket"
+   "premarket",
+   "entry",
+   "eod"
   ]
  },
  "finished": false,
@@ -42,8 +44,119 @@
    "positions": []
   },
   "shadow": {
-   "cash": 93837.4800348242,
-   "positions": []
+   "cash": 47592.88091373045,
+   "positions": [
+    {
+     "sym": "TECHM",
+     "entry_date": "2026-11-30",
+     "entry_time": "15:16",
+     "entry_px": 923.0,
+     "qty": 25,
+     "stop": 895.31,
+     "target": 959.92,
+     "hold": 1,
+     "min_hold": 1,
+     "sessions": 0,
+     "band": 20.0,
+     "series": "EQ",
+     "industry": "Information Technology",
+     "prev_close": 923.0,
+     "pred": 1.034,
+     "analog_avg": -2.751,
+     "size_mult": 0.5,
+     "note": "shadow: score bar 0.4, up to 2 stocks, hold 1 day(s), target +4.0%, stop-loss -3.0%",
+     "cfg_ver": 1,
+     "feat": {
+      "r1": -49.115,
+      "gap": -49.777,
+      "oc": 1.317,
+      "clv": 0.826,
+      "r2": -50.235,
+      "r5": -47.142,
+      "r20": -47.841,
+      "d_sma20": -47.05,
+      "d_sma50": -44.627,
+      "trend": 1.0,
+      "rsi": 15.626,
+      "atr": 11.538,
+      "vr": 1.552,
+      "pos20": 0.026,
+      "d_hi52": -50.626,
+      "tv_log": 2.56,
+      "band": 20.0,
+      "is_be": 0.0,
+      "streak": -2.0,
+      "n_r1": 1.423,
+      "n_d50": 9.505,
+      "vix": 16.14,
+      "vix_ch5": -6.813,
+      "dow": 0.0
+     },
+     "fund": {
+      "pe": 14.834458,
+      "pb": 2.7559726,
+      "mcap_cr": 163633,
+      "de": 7.249,
+      "roe": 0.19186,
+      "sector": "Technology"
+     }
+    },
+    {
+     "sym": "KTKBANK",
+     "entry_date": "2026-11-30",
+     "entry_time": "15:16",
+     "entry_px": 321.8,
+     "qty": 72,
+     "stop": 312.15,
+     "target": 334.67,
+     "hold": 1,
+     "min_hold": 1,
+     "sessions": 0,
+     "band": 20.0,
+     "series": "EQ",
+     "industry": "Financial Services",
+     "prev_close": 321.79998779296875,
+     "pred": 0.477,
+     "analog_avg": -0.595,
+     "size_mult": 0.5,
+     "note": "shadow: score bar 0.4, up to 2 stocks, hold 1 day(s), target +4.0%, stop-loss -3.0%",
+     "cfg_ver": 1,
+     "feat": {
+      "r1": -4.012,
+      "gap": 0.224,
+      "oc": -4.226,
+      "clv": 0.011,
+      "r2": -5.269,
+      "r5": -6.099,
+      "r20": 5.232,
+      "d_sma20": -4.016,
+      "d_sma50": -1.902,
+      "trend": 1.0,
+      "rsi": 42.924,
+      "atr": 4.117,
+      "vr": 0.529,
+      "pos20": 0.351,
+      "d_hi52": -13.215,
+      "tv_log": 1.783,
+      "band": 20.0,
+      "is_be": 0.0,
+      "streak": -6.0,
+      "n_r1": 1.423,
+      "n_d50": 9.505,
+      "vix": 16.14,
+      "vix_ch5": -6.813,
+      "dow": 0.0
+     },
+     "fund": {
+      "pe": 7.849135,
+      "pb": 0.8744539,
+      "mcap_cr": 12186,
+      "de": null,
+      "roe": 0.117180005,
+      "sector": "Financial Services"
+     }
+    }
+   ]
   }
  },
  "incidents": [
@@ -60,7 +173,7 @@
    "what": "Weekly self-tuning found settings that earned +101.5% over the last 12 months of unseen data, versus 45.6% for the current ones: score bar 0.4, up to 2 stocks, hold 1 day(s), target +4.0%, stop-loss -3.0%. They now trade in a separate practice account and replace the main settings automatically if they make more money over the next 20 trades."
   }
  ],
- "thr": 1.2,
+ "thr": 1.4,
  "risk_mult": 0.5,
  "learning": [
   {
@@ -427,7 +540,18 @@
    "above_thr": 50,
    "above_thr_avg": 0.03,
    "below_thr_avg": -0.51
+  },
+  {
+   "date": "2026-11-30",
+   "train_rows": 55735,
+   "thr": 1.4,
+   "risk_mult": 0.5,
+   "labelled": 3928,
+   "corr": 0.124,
+   "above_thr": 50,
+   "above_thr_avg": -0.11,
+   "below_thr_avg": -0.49
   }
  ],
- "model_through": "2026-11-27"
+ "model_through": "2026-11-30"
 }
