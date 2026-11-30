@@ -2,16 +2,6 @@
  "start": "2026-10-07",
  "end": "2026-12-02",
  "done": {
-  "2026-11-18": [
-   "premarket",
-   "entry",
-   "eod"
-  ],
-  "2026-11-19": [
-   "premarket",
-   "entry",
-   "eod"
-  ],
   "2026-11-20": [
    "premarket",
    "entry",
@@ -36,6 +26,9 @@
    "premarket",
    "entry",
    "eod"
+  ],
+  "2026-11-30": [
+   "premarket"
   ]
  },
  "finished": false,
