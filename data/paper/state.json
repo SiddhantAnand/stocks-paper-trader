@@ -2,11 +2,6 @@
  "start": "2026-10-07",
  "end": "2026-12-02",
  "done": {
-  "2026-11-20": [
-   "premarket",
-   "entry",
-   "eod"
-  ],
   "2026-11-23": [
    "premarket",
    "entry",
@@ -31,6 +26,9 @@
    "premarket",
    "entry",
    "eod"
+  ],
+  "2026-12-01": [
+   "premarket"
   ]
  },
  "finished": false,
@@ -56,7 +54,7 @@
      "target": 959.92,
      "hold": 1,
      "min_hold": 1,
-     "sessions": 0,
+     "sessions": 1,
      "band": 20.0,
      "series": "EQ",
      "industry": "Information Technology",
@@ -111,7 +109,7 @@
      "target": 334.67,
      "hold": 1,
      "min_hold": 1,
-     "sessions": 0,
+     "sessions": 1,
      "band": 20.0,
      "series": "EQ",
      "industry": "Financial Services",
