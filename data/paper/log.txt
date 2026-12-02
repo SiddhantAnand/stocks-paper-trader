@@ -893,3 +893,4 @@ TypeError: Cannot convert tz-naive timestamps, use tz_localize to localize
 2026-12-02 15:35:56 eod: model retrained on 55913 setups; thr 1.8 risk x0.5; accuracy {'labelled': 4113, 'corr': np.float64(0.126), 'above_thr': 50, 'above_thr_avg': np.float64(-0.11), 'below_thr_avg': np.float64(-0.49)}
 2026-12-02 15:35:56 run finished
 2026-12-02 17:17:43 job: run already finished
+2026-12-02 18:45:58 job: run already finished
