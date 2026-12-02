@@ -887,3 +887,8 @@ TypeError: Cannot convert tz-naive timestamps, use tz_localize to localize
 2026-12-02 05:54:26 live: session 2026-12-02, this run hands over at 02 Dec 11:24 if still busy
 2026-12-02 09:10:03 premarket: trading day, positions aged 
 2026-12-02 11:24:26 live: time budget used, handing over to a fresh run
+2026-12-02 11:24:59 live: session 2026-12-02, this run hands over at 02 Dec 16:54 if still busy
+2026-12-02 15:16:15 entry: 67 movers scored, 0 above thr 1.60, bought []
+2026-12-02 15:35:00 catch-up: processing ['2026-12-02']
+2026-12-02 15:35:56 eod: model retrained on 55913 setups; thr 1.8 risk x0.5; accuracy {'labelled': 4113, 'corr': np.float64(0.126), 'above_thr': 50, 'above_thr_avg': np.float64(-0.11), 'below_thr_avg': np.float64(-0.49)}
+2026-12-02 15:35:56 run finished

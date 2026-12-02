@@ -1,8 +1,8 @@
-# Daily paper-trading report - Tue, 01 Dec 2026
+# Daily paper-trading report - Wed, 02 Dec 2026
 > Practice trading with Rs 1,00,000 of virtual money. No real money is used. Run: 2026-10-07 to 2026-12-02.
 
 ## Today in one line
-**No new trades today.** 96 stocks moved 3% or more, and 0 scored above the model's bar of 1.6.
+**No new trades today.** 67 stocks moved 3% or more, and 0 scored above the model's bar of 1.8.
 
 ## Scoreboard (main strategy)
 | Measure | Value |
@@ -19,37 +19,33 @@
 | Evidence so far | 28 of ~80 trades needed for a reliable verdict |
 
 ## What happened today
-### Sold
-| Book | Stock | Bought at | Sold at | Result | Profit / loss | Why it was sold |
-|---|---|---|---|---|---|---|
-| shadow | **TECHM** | 923.00 | 920.75 | ▼ -0.59% | -Rs 137 | Holding period ended - sold at about 3:15 pm |
-| shadow | **KTKBANK** | 321.80 | 328.15 | ▲ +1.62% | +Rs 376 | Holding period ended - sold at about 3:15 pm |
+Nothing was bought or sold today.
 
 ## Today's market check
 | Measure | Value |
 |---|---|
-| Nifty 50 | 25,893 (▼ -0.98%) |
-| Market fear (India VIX) | 15.8 - nervous (below 15 calm, 15-20 nervous, above 20 fearful) |
-| Stocks scanned | 1,035 |
-| Moved 3% or more today | 96 |
-| Scored above the bar (1.6) | 0 |
+| Nifty 50 | 25,670 (▼ -0.86%) |
+| Market fear (India VIX) | 16.0 - nervous (below 15 calm, 15-20 nervous, above 20 fearful) |
+| Stocks scanned | 1,036 |
+| Moved 3% or more today | 67 |
+| Scored above the bar (1.8) | 0 |
 
 ## Top candidates the model looked at
 | Stock | Today's move | Model score | Decision |
 |---|---|---|---|
-| SKYGOLD | ▲ +5.62% | +0.05 | Skipped - score below the bar |
-| ADANIGREEN | ▼ -4.64% | -0.41 | Skipped - score below the bar |
-| MCX | ▼ -3.13% | -0.44 | Skipped - score below the bar |
-| MOTHERSON | ▼ -3.76% | -0.48 | Skipped - score below the bar |
-| PICCADIL | ▼ -3.29% | -0.49 | Skipped - score below the bar |
-| ASTERDM | ▼ -3.24% | -0.49 | Skipped - score below the bar |
-| WAAREERTL | ▼ -3.13% | -0.63 | Skipped - score below the bar |
-| PDSL | ▼ -3.72% | -0.66 | Skipped - score below the bar |
+| VMM | ▼ -4.12% | +0.22 | Skipped - score below the bar |
+| ARVINDFASN | ▼ -3.28% | +0.11 | Skipped - score below the bar |
+| NEOGEN | ▲ +4.64% | +0.10 | Skipped - score below the bar |
+| TATACHEM | ▼ -3.14% | +0.09 | Skipped - score below the bar |
+| RAIN | ▼ -3.31% | +0.09 | Skipped - score below the bar |
+| POONAWALLA | ▼ -3.25% | +0.06 | Skipped - score below the bar |
+| SAGILITY | ▼ -3.03% | +0.03 | Skipped - score below the bar |
+| OLAELEC | ▼ -3.18% | +0.03 | Skipped - score below the bar |
 
 ## How the model is learning
-- Retrained tonight on **55,903** past setups, including every setup that finished today. Recent data counts more.
-- The bar to buy is **1.6** and position size is **50%**. Both tighten automatically after a losing streak and relax after a winning one.
-- Prediction check: of 4022 past predictions, stocks above the bar averaged ▼ -0.11% next day vs ▼ -0.47% for the rest.
+- Retrained tonight on **55,913** past setups, including every setup that finished today. Recent data counts more.
+- The bar to buy is **1.8** and position size is **50%**. Both tighten automatically after a losing streak and relax after a winning one.
+- Prediction check: of 4113 past predictions, stocks above the bar averaged ▼ -0.11% next day vs ▼ -0.49% for the rest.
 
 ## Experiments running alongside
 | Book | Value | Total profit / loss | Trades | What it tests |
