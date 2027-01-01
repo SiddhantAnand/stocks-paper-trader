@@ -1068,3 +1068,4 @@ TypeError: Cannot convert tz-naive timestamps, use tz_localize to localize
 2027-01-01 16:29:39 job: run already finished
 2027-01-01 19:28:04 job: run already finished
 2027-01-01 23:44:16 job: run already finished
+2027-01-02 02:22:10 job: run already finished
